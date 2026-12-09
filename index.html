@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zachary Wohlstein — Multi-Media Professional</title>
+<meta name="description" content="Zachary Wohlstein — video producer, editor, and cinematographer based in San Marcos, Texas. Broadcast, documentary, virtual production, and marketing media.">
+<meta property="og:title" content="Zachary Wohlstein — Multi-Media Professional">
+<meta property="og:description" content="Producer · Editor · Cinematographer. Broadcast TV, virtual production, and marketing media.">
+<meta property="og:url" content="https://wohlstein.media/">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%23c8102e'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --void:#0e1110;
+    --void2:#181b19;
+    --tally:#c8102e;
+    --moss:#4b5d45;
+    --brass:#a9895c;
+    --parchment:#f3efe4;
+    --paper2:#e9e3d6;
+    --ink:#1b1b18;
+    --line-dark: rgba(243,239,228,.16);
+    --line-light: rgba(27,27,24,.14);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Source Serif 4', Georgia, serif;
+    color:var(--ink);
+    background:var(--parchment);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  .display{font-family:'Oswald', sans-serif;}
+
+  a{color:inherit;}
+  ::selection{background:var(--tally);color:var(--parchment);}
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky;top:0;z-index:20;
+    background:var(--void);
+    color:var(--parchment);
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 40px;
+    border-bottom:1px solid var(--line-dark);
+  }
+  .brand{display:flex;align-items:center;gap:10px;}
+  .tally-dot{
+    width:9px;height:9px;border-radius:50%;
+    background:var(--tally);
+    box-shadow:0 0 8px 1px rgba(200,16,46,.7);
+    animation:pulse 2.4s ease-in-out infinite;
+  }
+  @media (prefers-reduced-motion: reduce){ .tally-dot{animation:none;} }
+  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+  .brand .name{
+    font-family:'Oswald',sans-serif;font-weight:600;
+    font-size:15px;letter-spacing:2px;
+  }
+  nav{display:flex;gap:28px;}
+  nav a{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;letter-spacing:1.5px;text-decoration:none;
+    text-transform:uppercase;color:#cfc9bc;
+    position:relative;padding-bottom:3px;
+  }
+  nav a:hover{color:var(--parchment);}
+  nav a::after{
+    content:"";position:absolute;left:0;bottom:0;height:1px;width:0;
+    background:var(--tally);transition:width .25s ease;
+  }
+  nav a:hover::after{width:100%;}
+  .contact-btn{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:1.5px;
+    text-transform:uppercase;text-decoration:none;
+    border:1px solid var(--tally);color:var(--parchment);
+    padding:9px 18px;
+  }
+  .contact-btn:hover{background:var(--tally);}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:var(--void);
+    color:var(--parchment);
+    min-height:78vh;
+    display:flex;flex-direction:column;justify-content:flex-end;
+    padding:0 0 0 0;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0px, rgba(255,255,255,.025) 1px, transparent 1px, transparent 3px);
+    pointer-events:none;
+  }
+  .hero-readout{
+    position:absolute;top:28px;left:40px;
+    display:flex;align-items:center;gap:10px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;letter-spacing:1px;color:#e2b2b8;
+    z-index:2;
+  }
+  .hero-readout .tally-dot{width:7px;height:7px;}
+  .hero-corner{
+    position:absolute;width:26px;height:26px;
+    border-color:rgba(243,239,228,.35);
+    z-index:2;
+  }
+  .hero-corner.tl{top:70px;left:40px;border-top:1px solid;border-left:1px solid;}
+  .hero-corner.tr{top:70px;right:40px;border-top:1px solid;border-right:1px solid;}
+  .hero-lower-third{
+    position:relative;z-index:2;
+    margin:0 40px 60px;
+    max-width:640px;
+  }
+  .hero-lower-third .bar{
+    background:var(--moss);
+    display:inline-block;
+    padding:6px 16px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;letter-spacing:2px;
+    text-transform:uppercase;
+    color:var(--parchment);
+    margin-bottom:14px;
+  }
+  .hero h1{
+    font-family:'Oswald',sans-serif;font-weight:700;
+    font-size:clamp(40px,7vw,76px);
+    letter-spacing:1px;line-height:1.02;
+    border-left:4px solid var(--tally);
+    padding-left:22px;
+  }
+  .hero h1 .last{display:block;color:#a8a39a;font-weight:500;}
+  .hero p.role{
+    margin-top:16px;padding-left:26px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:14px;letter-spacing:1px;color:#cfc9bc;
+    text-transform:uppercase;
+  }
+
+  /* ---------- SECTION shell ---------- */
+  section{padding:90px 40px;max-width:1120px;margin:0 auto;}
+  section.hero{max-width:none;padding:0;}
+  .works-band{background:var(--paper2);}
+  .works-section{background:transparent;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:3px;
+    text-transform:uppercase;color:var(--moss);margin-bottom:10px;display:block;
+  }
+  h2.section-title{
+    font-family:'Oswald',sans-serif;font-weight:600;
+    font-size:clamp(28px,4vw,40px);margin-bottom:44px;letter-spacing:.5px;
+  }
+
+  /* ---------- ABOUT ---------- */
+  .about{display:flex;gap:60px;align-items:flex-start;flex-wrap:wrap;}
+  .viewfinder{
+    position:relative;flex:1;min-width:280px;
+    aspect-ratio:4/5;background:var(--void);
+  }
+  .viewfinder .frame-corner{position:absolute;width:22px;height:22px;border-color:var(--brass);}
+  .viewfinder .fc-tl{top:14px;left:14px;border-top:2px solid;border-left:2px solid;}
+  .viewfinder .fc-tr{top:14px;right:14px;border-top:2px solid;border-right:2px solid;}
+  .viewfinder .fc-bl{bottom:14px;left:14px;border-bottom:2px solid;border-left:2px solid;}
+  .viewfinder .fc-br{bottom:14px;right:14px;border-bottom:2px solid;border-right:2px solid;}
+  .viewfinder .center-label{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    flex-direction:column;gap:6px;color:#8b8a83;text-align:center;
+  }
+  .viewfinder .center-label .mono{font-size:11px;letter-spacing:2px;}
+  .viewfinder .crosshair{width:34px;height:34px;position:relative;opacity:.55;}
+  .viewfinder .crosshair::before,.viewfinder .crosshair::after{
+    content:"";position:absolute;background:#8b8a83;
+  }
+  .viewfinder .crosshair::before{top:50%;left:0;width:100%;height:1px;}
+  .viewfinder .crosshair::after{left:50%;top:0;width:1px;height:100%;}
+
+  .viewfinder img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+  .work-card .thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+  .work-card .thumb{aspect-ratio:16/9;height:auto;}
+  .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;list-style:none;}
+  .skills li{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.5px;
+    border:1px solid var(--brass);color:#5a4b34;padding:5px 10px;background:rgba(169,137,92,.06);}
+  .exp-item .dates{color:#6b6a62;}
+  .edu{margin-top:60px;}
+  .edu h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:21px;}
+  .edu p{font-size:15px;color:#2b2a26;max-width:720px;}
+  .about .copy{flex:1.4;min-width:300px;}
+  .about .copy h3{
+    font-family:'Oswald',sans-serif;font-weight:600;font-size:24px;margin-bottom:16px;
+  }
+  .about .copy p{margin-bottom:16px;font-size:17px;color:#2b2a26;}
+  .about .copy p+p{margin-top:16px;}
+
+  .slate-note{
+    margin-top:32px;
+    border:1px dashed var(--brass);
+    padding:14px 18px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;line-height:1.6;color:#5a4b34;
+    background:rgba(169,137,92,.06);
+  }
+  .slate-note .tag{color:var(--tally);font-weight:600;letter-spacing:1px;}
+
+  /* ---------- WORKS ---------- */
+  .works-section{background:var(--paper2);}
+  .works-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:28px;}
+  .work-card{background:var(--parchment);border:1px solid var(--line-light);}
+  .work-card .slate-tab{
+    display:flex;justify-content:space-between;align-items:center;
+    background:var(--void);color:var(--parchment);
+    padding:8px 14px;
+    font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1.5px;
+    text-transform:uppercase;
+  }
+  .work-card .slate-tab .cat{color:#e2b2b8;}
+  .work-card .thumb{
+    position:relative;background:var(--void2);
+    display:flex;align-items:center;justify-content:center;
+    color:#726f66;font-family:'IBM Plex Mono',monospace;font-size:12px;
+  }
+  .work-card .thumb .fc{position:absolute;width:16px;height:16px;border-color:rgba(243,239,228,.3);}
+  .work-card .thumb .fc.tl{top:10px;left:10px;border-top:1px solid;border-left:1px solid;}
+  .work-card .thumb .fc.br{bottom:10px;right:10px;border-bottom:1px solid;border-right:1px solid;}
+  .work-card .body{padding:18px 18px 22px;}
+  .work-card h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:18px;margin-bottom:8px;}
+  .work-card p{font-size:14.5px;color:#3d3b35;}
+
+  /* ---------- EXPERIENCE (timeline) ---------- */
+  .timeline{position:relative;padding-left:26px;}
+  .timeline::before{
+    content:"";position:absolute;left:6px;top:6px;bottom:6px;width:1px;
+    background:var(--line-light);
+  }
+  .exp-item{position:relative;padding:0 0 46px 30px;}
+  .exp-item:last-child{padding-bottom:0;}
+  .exp-item::before{
+    content:"";position:absolute;left:-4px;top:5px;
+    width:11px;height:11px;border-radius:50%;
+    background:var(--parchment);border:2px solid var(--tally);
+  }
+  .exp-item .in-label{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:1.5px;
+    color:var(--moss);text-transform:uppercase;margin-bottom:6px;display:block;
+  }
+  .exp-item h3{font-family:'Oswald',sans-serif;font-weight:600;font-size:21px;}
+  .exp-item .role{
+    font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:.5px;
+    color:var(--tally);margin-top:4px;margin-bottom:14px;display:block;
+  }
+  .exp-item ul{margin-left:18px;}
+  .exp-item li{font-size:15px;margin-bottom:6px;color:#2b2a26;}
+
+  .resume-wrap{margin-bottom:50px;}
+  .resume-btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:1.5px;
+    text-transform:uppercase;text-decoration:none;
+    background:var(--void);color:var(--parchment);
+    padding:13px 22px;
+  }
+  .resume-btn:hover{background:var(--moss);}
+
+  /* ---------- FOOTER / TAIL SLATE ---------- */
+  footer{
+    background:var(--void);color:var(--parchment);
+    padding:56px 40px 40px;
+  }
+  .tail-slate{
+    max-width:1120px;margin:0 auto;
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:30px;border-top:1px solid var(--line-dark);padding-top:34px;
+  }
+  .tail-slate .field .mono-label{
+    font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:2px;
+    text-transform:uppercase;color:#8b8a83;margin-bottom:8px;display:block;
+  }
+  .tail-slate .field .value{font-family:'Oswald',sans-serif;font-size:17px;}
+  .tail-slate .field a{text-decoration:none;border-bottom:1px solid var(--tally);}
+  footer .foot-note{
+    max-width:1120px;margin:34px auto 0;
+    font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5c5a52;
+    letter-spacing:.5px;
+  }
+
+  @media (max-width:640px){
+    header{padding:14px 20px;}
+    nav{display:none;}
+    section{padding:60px 20px;}
+    .hero-lower-third{margin:0 20px 44px;}
+    .hero-corner, .hero-readout{left:20px;}
+    .hero-corner.tr{right:20px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <span class="tally-dot"></span>
+    <span class="name">ZACHARY WOHLSTEIN</span>
+  </div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#works">Works</a>
+    <a href="#experience">Experience</a>
+  </nav>
+  <a class="contact-btn" href="#contact">Contact</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-readout">
+    <span class="tally-dot"></span>
+    <span id="timecode">REC ● 00:00:00:00</span>
+  </div>
+  <div class="hero-corner tl"></div>
+  <div class="hero-corner tr"></div>
+  <div class="hero-lower-third">
+    <span class="bar mono">On Location — San Marcos, TX</span>
+    <h1>ZACHARY<span class="last">WOHLSTEIN</span></h1>
+    <p class="role">Multi-Media Producer · Editor · Cinematographer</p>
+  </div>
+</section>
+
+<section id="about">
+  <span class="eyebrow">01 — About</span>
+  <h2 class="section-title">Behind the Camera</h2>
+  <div class="about">
+    <div class="viewfinder">
+      <div class="frame-corner fc-tl"></div>
+      <div class="frame-corner fc-tr"></div>
+      <div class="frame-corner fc-bl"></div>
+      <div class="frame-corner fc-br"></div>
+      <div class="center-label">
+        <div class="crosshair"></div>
+        <span class="mono">NO SIGNAL</span>
+      </div>
+    </div>
+    <div class="copy">
+      <h3>Introducing Me</h3>
+      <p>For nearly a decade, I have worked in the media industry across broadcast television, narrative television, marketing media, and online content production. I've gained proficiency in industry-standard editing software and have become more than capable of not only creating quality media content, but making sure that content connects with an audience.</p>
+      <p>Today I'm a Video Specialist at Texas State University, where I launched and run the ALIAS Virtual Production Studio and ALIAS Audio &amp; Music Production spaces. I was born and raised in Kentucky, earned my degree in Media Arts at the University of Kentucky, and moved to Texas in 2019 to start my career in media and television. Outside of film and TV, I love technology, ancient history, and the outdoors — kayaking, rock climbing, and hiking are some of my favorite ways to unwind.</p>
+      <ul class="skills">
+        <li>Adobe Creative Suite</li><li>Videography &amp; Editing</li><li>Virtual Production</li>
+        <li>Production Coordination</li><li>Live TV Studio</li><li>YouTube Studio / Analytics</li>
+        <li>Content Traffic Management</li><li>Data Storage Systems</li><li>Team Management</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<div class="works-band">
+<section class="works-section" id="works">
+  <span class="eyebrow">02 — Selected Work</span>
+  <h2 class="section-title">Works</h2>
+  <div class="works-grid">
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Wildlife</span><span>REEL</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>Wildlife Reel</h3><p>Favorite shots from the 2023 season of Deer and Wildlife Stories. Producer and editor for all episodes; filmed, colored, and edited every shot in this reel.</p></div>
+    </div>
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Motion</span><span>REEL</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>General Animations Reel</h3><p>Motion graphics and animation work spanning broadcast graphics and marketing content.</p></div>
+    </div>
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Podcast</span><span>AUDIO/VIDEO</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>Legends and Lagers</h3><p>A passion project podcast hosted and produced with my brother, exploring strange stories and legends from around the world.</p></div>
+    </div>
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Broadcast</span><span>OPEN</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>Dream Makers — Season 2 Open</h3><p>Season two opener recapping season one, with the host traveling through time via the Back to the Future time machine.</p></div>
+    </div>
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Commercial</span><span>SPOT</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>Old Wisconsin Poker Spot</h3><p>Commercial production work.</p></div>
+    </div>
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Wildlife</span><span>EP. 11</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>"World's Prettiest Whitetails"</h3><p>Deer and Wildlife Stories, Ep. 11 — aired nationally on the Pursuit Channel. Producer, cinematographer, and editor for the 2023 season.</p></div>
+    </div>
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Documentary</span><span>SHORT</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>Kentucky's Ghosthunter</h3><p>Short documentary-style feature.</p></div>
+    </div>
+    <div class="work-card">
+      <div class="slate-tab"><span class="cat">Narrative</span><span>SHORT</span></div>
+      <div class="thumb"><span class="fc tl"></span>▶ VIDEO COMING SOON<span class="fc br"></span></div>
+      <div class="body"><h3>Dying Man (Short Version)</h3><p>Short narrative film.</p></div>
+    </div>
+  </div>
+</section>
+</div>
+
+<section id="experience">
+  <span class="eyebrow">03 — Career</span>
+  <h2 class="section-title">Experience</h2>
+  <div class="resume-wrap">
+    <a class="resume-btn" href="Zachary-Wohlstein-Resume.pdf" target="_blank" rel="noopener">↓ View Full Resume</a>
+  </div>
+
+  <div class="timeline">
+    <div class="exp-item">
+      <span class="in-label">IN — Current <span class="dates">· May 2024 – Present</span></span>
+      <h3>Texas State University</h3>
+      <span class="role">Video Specialist</span>
+      <ul>
+        <li>Launched and manage the ALIAS Virtual Production Studio and ALIAS Audio &amp; Music Production spaces</li>
+        <li>Consult with students, staff, and faculty on media production</li>
+        <li>Produce promotional content for the Academic Innovation department and its subsidiaries</li>
+        <li>Teach NASA-backed micro-credential workshops on audio and video production</li>
+        <li>Helped establish the video capture process for the Texas Veterans Legacy for Tomorrow project and the Journal of Interactive Veteran Experiences</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <span class="in-label">IN — Prior <span class="dates">· Mar 2020 – May 2024</span></span>
+      <h3>The High Road Group</h3>
+      <span class="role">Producer · Web Traffic Manager</span>
+      <ul>
+        <li>Producer on the television shows Deer and Wildlife Stories and Dream Makers</li>
+        <li>Managed distribution of all THRG shows to networks in the U.S. and Canada</li>
+        <li>Built and maintained the company's data storage systems</li>
+        <li>Ran the company's social media and maintained sponsor and client portfolios</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <span class="in-label">IN — Prior <span class="dates">· May 2023 – Dec 2023</span></span>
+      <h3>Legends and Lagers Podcast</h3>
+      <span class="role">Host · Producer</span>
+      <ul>
+        <li>Researched topics and wrote scripts</li>
+        <li>Hosted and filmed weekly episodes</li>
+        <li>Edited full episodes and social media cuts</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <span class="in-label">IN — Prior <span class="dates">· Aug 2019 – Jan 2020</span></span>
+      <h3>Texas Crew Productions</h3>
+      <span class="role">Intern · Production Assistant · Assistant Editor</span>
+      <ul>
+        <li>Assisted across pre- and post-production</li>
+        <li>Provided research for producers and showrunners</li>
+        <li>Worked as a production assistant on local shoots</li>
+        <li>Worked directly with the company president as an assistant editor</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <span class="in-label">IN — Prior <span class="dates">· Jul 2019 – Jan 2020</span></span>
+      <h3>U.S. Money Reserve</h3>
+      <span class="role">Video Production Intern</span>
+      <ul>
+        <li>Created and edited weekly digital shows for the company's YouTube channel</li>
+        <li>Built animations and motion graphics in After Effects</li>
+        <li>Produced marketing imagery in Photoshop</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <span class="in-label">IN — Prior <span class="dates">· Jan 2019 – Jul 2019</span></span>
+      <h3>Comal County Habitat for Humanity</h3>
+      <span class="role">Visual Video Intern</span>
+      <ul>
+        <li>Created year-in-review impact videos</li>
+        <li>Recorded events through video and photography</li>
+        <li>Conducted interviews with future homeowners</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <span class="in-label">IN — Earliest <span class="dates">· Aug 2018 – Dec 2018</span></span>
+      <h3>Midday Kentucky, ABC36</h3>
+      <span class="role">Intern</span>
+      <ul>
+        <li>Sourced and scheduled guests</li>
+        <li>Assisted in filming off-site pre-recorded segments</li>
+        <li>Found and wrote stories for the show</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <span class="in-label">IN — Earliest <span class="dates">· Aug 2018 – Dec 2018</span></span>
+      <h3>Digital Chumps</h3>
+      <span class="role">Writer · Production Assistant</span>
+      <ul>
+        <li>Reviewed films, television, and video games</li>
+        <li>Supported live streams and video reviews</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="edu">
+    <span class="eyebrow">Education · 2015 – 2019</span>
+    <h3>University of Kentucky</h3>
+    <span class="role mono" style="color:var(--tally);font-size:12.5px;display:block;margin:4px 0 10px;">B.A. Media Arts &amp; Studies</span>
+    <p>Specialized in media production with a minor in communications. Treasurer of the UK Creative Filming Club.</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="tail-slate">
+    <div class="field">
+      <span class="mono-label">Location</span>
+      <span class="value">San Marcos, TX</span>
+    </div>
+    <div class="field">
+      <span class="mono-label">Phone</span>
+      <span class="value">(859) 333-5961</span>
+    </div>
+    <div class="field">
+      <span class="mono-label">Email</span>
+      <span class="value"><a href="mailto:zac@wohlstein.media">zac@wohlstein.media</a></span>
+    </div>
+  </div>
+  <div class="foot-note">© <span id="year"></span> Zachary Wohlstein — All footage and stills property of their respective productions.</div>
+</footer>
+
+<script>
+  // Ticking timecode readout in hero, purely decorative motion
+  (function(){
+    var el = document.getElementById('timecode');
+    if(!el) return;
+    var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if(reduced){ el.textContent = 'REC ● 00:00:00:00'; return; }
+    var frame=0, sec=0, min=0, hr=0;
+    function pad(n){return n.toString().padStart(2,'0');}
+    setInterval(function(){
+      frame++;
+      if(frame>=24){frame=0;sec++;}
+      if(sec>=60){sec=0;min++;}
+      if(min>=60){min=0;hr++;}
+      el.textContent = 'REC ● ' + pad(hr)+':'+pad(min)+':'+pad(sec)+':'+pad(frame);
+    }, 1000/24);
+  })();
+  // Video embeds: put a YouTube/Vimeo embed URL in a card's data-embed attribute
+  document.querySelectorAll('.work-card[data-embed]').forEach(function(card){
+    var url = card.getAttribute('data-embed'); if(!url) return;
+    var t = card.querySelector('.thumb');
+    t.innerHTML = '<iframe src="'+url+'" title="'+card.querySelector('h3').textContent.replace(/"/g,'')+'" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>';
+  });
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
