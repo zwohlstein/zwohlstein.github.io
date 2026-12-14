@@ -21,6 +21,20 @@ content:
           - { name: first_name, label: First name, type: string, required: true }
           - { name: last_name, label: Last name, type: string, required: true }
           - { name: roles, label: Roles line, type: string, description: "Separate roles with ·" }
+          - name: video
+            label: Banner video
+            type: file
+            description: "Optional. Plays silently on a loop behind your name. Use an MP4 (H.264), 8–20 seconds, 1920×1080 or smaller, no audio, ideally under 10 MB. Leave empty for the plain dark banner."
+            options:
+              extensions: [mp4]
+              maxsize: 25MB
+          - name: poster
+            label: Banner still image
+            type: image
+            description: "Optional. Shown while the video loads, and instead of it for visitors who turn off motion. A frame from the video works best."
+            options:
+              extensions: [jpg, jpeg, png, webp]
+              maxsize: 2MB
 
       - name: about
         label: About section

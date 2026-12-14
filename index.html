@@ -100,6 +100,13 @@
       repeating-linear-gradient(0deg, rgba(255,255,255,.025) 0px, rgba(255,255,255,.025) 1px, transparent 1px, transparent 3px);
     pointer-events:none;
   }
+  .hero-media{position:absolute;inset:0;z-index:0;}
+  .hero-media video,.hero-media img{width:100%;height:100%;object-fit:cover;display:block;}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(to top, rgba(10,10,10,.88) 0%, rgba(10,10,10,.45) 45%, rgba(10,10,10,.3) 100%);
+  }
+  .hero::before{z-index:1;}
   .hero-readout{
     position:absolute;top:28px;left:40px;
     display:flex;align-items:center;gap:10px;
@@ -321,6 +328,7 @@
 </header>
 
 <section class="hero" id="home">
+  <div class="hero-media" id="hero-media" aria-hidden="true"></div>
   <div class="hero-readout">
     <span class="tally-dot"></span>
     <span id="timecode">REC ● 00:00:00:00</span>
@@ -445,6 +453,25 @@
       var v = k in binds ? binds[k] : get(c, k);
       n.textContent = v == null ? '' : v;
     });
+
+    // Banner video (muted, looping) or still image behind the hero
+    var media = document.getElementById('hero-media');
+    var still = matchMedia('(prefers-reduced-motion: reduce)').matches ||
+                (navigator.connection && navigator.connection.saveData);
+    if(c.hero.video && !still){
+      var v = el('video');
+      v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true;
+      v.setAttribute('muted',''); v.setAttribute('playsinline','');
+      v.preload = 'auto';
+      if(c.hero.poster) v.poster = c.hero.poster;
+      v.src = c.hero.video;
+      media.appendChild(v);
+      var p = v.play(); if(p && p.catch) p.catch(function(){});
+    } else if(c.hero.poster){
+      var pi = el('img'); pi.src = c.hero.poster; pi.alt = ''; media.appendChild(pi);
+    } else {
+      media.remove();
+    }
 
     // About
     var photo = document.getElementById('about-photo');
