@@ -1,0 +1,125 @@
+# Pages CMS editor setup: https://app.pagescms.org
+# Everything on wohlstein.media comes from content/site.json; this file
+# describes that content as an editing form.
+
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: hero
+        label: Top banner
+        type: object
+        fields:
+          - { name: location, label: Location tag, type: string }
+          - { name: first_name, label: First name, type: string, required: true }
+          - { name: last_name, label: Last name, type: string, required: true }
+          - { name: roles, label: Roles line, type: string, description: "Separate roles with ·" }
+
+      - name: about
+        label: About section
+        type: object
+        fields:
+          - { name: heading, label: Section heading, type: string }
+          - { name: subheading, label: Subheading, type: string }
+          - name: photo
+            label: Portrait photo
+            type: image
+            description: "Shown in the viewfinder frame. Tall or square photos work best; the sides get trimmed."
+            options:
+              extensions: [jpg, jpeg, png, webp]
+              maxsize: 2MB
+          - { name: photo_alt, label: Photo description (for screen readers), type: string }
+          - name: paragraphs
+            label: Paragraphs
+            type: text
+            list: true
+          - name: skills
+            label: Skill tags
+            type: string
+            list: true
+
+      - name: works
+        label: Works section
+        type: object
+        fields:
+          - { name: heading, label: Section heading, type: string }
+          - name: cards
+            label: Work cards
+            description: "Drag to reorder. The first card shows first on the site."
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.title}"
+            fields:
+              - { name: title, label: Title, type: string, required: true }
+              - { name: category, label: Category (red label), type: string }
+              - { name: tag, label: Tag (right side of the card label), type: string }
+              - name: video
+                label: Video link
+                type: string
+                description: "Paste a normal YouTube or Vimeo link, e.g. https://vimeo.com/802507469. Leave empty to show the image or 'video coming soon'."
+              - name: image
+                label: Still image (used when there is no video)
+                type: image
+                options:
+                  extensions: [jpg, jpeg, png, webp]
+                  maxsize: 2MB
+              - { name: description, label: Description, type: text }
+
+      - name: experience
+        label: Experience section
+        type: object
+        fields:
+          - { name: heading, label: Section heading, type: string }
+          - name: resume
+            label: Resume PDF
+            type: file
+            description: "Leave empty to hide the View Full Resume button."
+            options:
+              extensions: [pdf]
+          - name: jobs
+            label: Jobs
+            description: "Newest first. Drag to reorder."
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{fields.company}"
+            fields:
+              - name: label
+                label: Timeline label
+                type: select
+                options:
+                  values: [Current, Prior, Earliest]
+              - { name: dates, label: Dates, type: string }
+              - { name: company, label: Company, type: string, required: true }
+              - { name: role, label: Role, type: string }
+              - name: bullets
+                label: Bullet points
+                type: string
+                list: true
+
+      - name: education
+        label: Education
+        type: object
+        fields:
+          - { name: dates, label: Dates, type: string }
+          - { name: school, label: School, type: string }
+          - { name: degree, label: Degree, type: string }
+          - { name: details, label: Details, type: text }
+
+      - name: contact
+        label: Contact (footer)
+        type: object
+        fields:
+          - { name: location, label: Location, type: string }
+          - { name: phone, label: Phone, type: string, description: "Leave empty to hide the phone number." }
+          - { name: email, label: Email, type: string, required: true }

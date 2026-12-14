@@ -1,0 +1,214 @@
+{
+  "hero": {
+    "location": "San Marcos, TX",
+    "first_name": "Zachary",
+    "last_name": "Wohlstein",
+    "roles": "Multi-Media Producer · Editor · Cinematographer"
+  },
+  "about": {
+    "heading": "Behind the Camera",
+    "subheading": "Introducing Me",
+    "photo": "/uploads/headshot.webp",
+    "photo_alt": "Zachary Wohlstein in a virtual production studio",
+    "paragraphs": [
+      "For nearly a decade, I have worked in the media industry across broadcast television, narrative television, marketing media, and online content production. I've gained proficiency in industry-standard editing software and have become more than capable of not only creating quality media content, but making sure that content connects with an audience.",
+      "Today I'm a Video Specialist at Texas State University, where I launched and run the ALIAS Virtual Production Studio and ALIAS Audio & Music Production spaces. I was born and raised in Kentucky, earned my degree in Media Arts at the University of Kentucky, and moved to Texas in 2019 to start my career in media and television. Outside of film and TV, I love technology, ancient history, and the outdoors — kayaking, rock climbing, and hiking are some of my favorite ways to unwind."
+    ],
+    "skills": [
+      "Adobe Creative Suite",
+      "Videography & Editing",
+      "Virtual Production",
+      "Production Coordination",
+      "Live TV Studio",
+      "YouTube Studio / Analytics",
+      "Content Traffic Management",
+      "Data Storage Systems",
+      "Team Management"
+    ]
+  },
+  "works": {
+    "heading": "Works",
+    "cards": [
+      {
+        "title": "Demo Reel",
+        "category": "Demo",
+        "tag": "Reel",
+        "video": "https://vimeo.com/332765561",
+        "image": "",
+        "description": "A short showcase of shots I filmed, directed, or edited."
+      },
+      {
+        "title": "Wildlife Reel",
+        "category": "Wildlife",
+        "tag": "Reel",
+        "video": "https://vimeo.com/802507469",
+        "image": "",
+        "description": "Favorite shots from the 2023 season of Deer and Wildlife Stories. Producer and editor for all episodes; filmed, colored, and edited every shot in this reel."
+      },
+      {
+        "title": "General Animations Reel",
+        "category": "Motion",
+        "tag": "Reel",
+        "video": "https://vimeo.com/387027179",
+        "image": "",
+        "description": "A showcase of animations and motion graphics I created for U.S. Money Reserve."
+      },
+      {
+        "title": "Legends and Lagers",
+        "category": "Podcast",
+        "tag": "Audio/Video",
+        "video": "",
+        "image": "",
+        "description": "A passion project podcast hosted and produced with my brother, exploring strange stories and legends from around the world."
+      },
+      {
+        "title": "Dream Makers — Season 2 Open",
+        "category": "Broadcast",
+        "tag": "Open",
+        "video": "",
+        "image": "",
+        "description": "Season two opener recapping season one, with the host traveling through time via the Back to the Future time machine."
+      },
+      {
+        "title": "Old Wisconsin Poker Spot",
+        "category": "Commercial",
+        "tag": "Spot",
+        "video": "",
+        "image": "",
+        "description": "Commercial production work."
+      },
+      {
+        "title": "“World's Prettiest Whitetails”",
+        "category": "Wildlife",
+        "tag": "Ep. 11",
+        "video": "",
+        "image": "",
+        "description": "Deer and Wildlife Stories, Ep. 11 — aired nationally on the Pursuit Channel. Producer, cinematographer, and editor for the 2023 season."
+      },
+      {
+        "title": "Kentucky's Ghosthunter",
+        "category": "Documentary",
+        "tag": "Short",
+        "video": "https://vimeo.com/392142464",
+        "image": "",
+        "description": "A short documentary made for Patti Starr to tell her story and promote her Ghost Walks."
+      },
+      {
+        "title": "Dying Man (Short Version)",
+        "category": "Narrative",
+        "tag": "Short",
+        "video": "https://vimeo.com/392142802",
+        "image": "",
+        "description": "A quick recut of a student film I helped make in 2018."
+      }
+    ]
+  },
+  "experience": {
+    "heading": "Experience",
+    "resume": "/uploads/Zachary-Wohlstein-Resume.pdf",
+    "jobs": [
+      {
+        "label": "Current",
+        "dates": "May 2024 – Present",
+        "company": "Texas State University",
+        "role": "Video Specialist",
+        "bullets": [
+          "Launched and manage the ALIAS Virtual Production Studio and ALIAS Audio & Music Production spaces",
+          "Consult with students, staff, and faculty on media production",
+          "Produce promotional content for the Academic Innovation department and its subsidiaries",
+          "Teach NASA-backed micro-credential workshops on audio and video production",
+          "Helped establish the video capture process for the Texas Veterans Legacy for Tomorrow project and the Journal of Interactive Veteran Experiences"
+        ]
+      },
+      {
+        "label": "Prior",
+        "dates": "Mar 2020 – May 2024",
+        "company": "The High Road Group",
+        "role": "Producer · Web Traffic Manager",
+        "bullets": [
+          "Producer on the television shows Deer and Wildlife Stories and Dream Makers",
+          "Managed distribution of all THRG shows to networks in the U.S. and Canada",
+          "Built and maintained the company's data storage systems",
+          "Ran the company's social media and maintained sponsor and client portfolios"
+        ]
+      },
+      {
+        "label": "Prior",
+        "dates": "May 2023 – Dec 2023",
+        "company": "Legends and Lagers Podcast",
+        "role": "Host · Producer",
+        "bullets": [
+          "Researched topics and wrote scripts",
+          "Hosted and filmed weekly episodes",
+          "Edited full episodes and social media cuts"
+        ]
+      },
+      {
+        "label": "Prior",
+        "dates": "Aug 2019 – Jan 2020",
+        "company": "Texas Crew Productions",
+        "role": "Intern · Production Assistant · Assistant Editor",
+        "bullets": [
+          "Assisted across pre- and post-production",
+          "Provided research for producers and showrunners",
+          "Worked as a production assistant on local shoots",
+          "Worked directly with the company president as an assistant editor"
+        ]
+      },
+      {
+        "label": "Prior",
+        "dates": "Jul 2019 – Jan 2020",
+        "company": "U.S. Money Reserve",
+        "role": "Video Production Intern",
+        "bullets": [
+          "Created and edited weekly digital shows for the company's YouTube channel",
+          "Built animations and motion graphics in After Effects",
+          "Produced marketing imagery in Photoshop"
+        ]
+      },
+      {
+        "label": "Prior",
+        "dates": "Jan 2019 – Jul 2019",
+        "company": "Comal County Habitat for Humanity",
+        "role": "Visual Video Intern",
+        "bullets": [
+          "Created year-in-review impact videos",
+          "Recorded events through video and photography",
+          "Conducted interviews with future homeowners"
+        ]
+      },
+      {
+        "label": "Earliest",
+        "dates": "Aug 2018 – Dec 2018",
+        "company": "Midday Kentucky, ABC36",
+        "role": "Intern",
+        "bullets": [
+          "Sourced and scheduled guests",
+          "Assisted in filming off-site pre-recorded segments",
+          "Found and wrote stories for the show"
+        ]
+      },
+      {
+        "label": "Earliest",
+        "dates": "Aug 2018 – Dec 2018",
+        "company": "Digital Chumps",
+        "role": "Writer · Production Assistant",
+        "bullets": [
+          "Reviewed films, television, and video games",
+          "Supported live streams and video reviews"
+        ]
+      }
+    ]
+  },
+  "education": {
+    "dates": "2015 – 2019",
+    "school": "University of Kentucky",
+    "degree": "B.A. Media Arts & Studies",
+    "details": "Specialized in media production with a minor in communications. Treasurer of the UK Creative Filming Club."
+  },
+  "contact": {
+    "location": "San Marcos, TX",
+    "phone": "(859) 333-5961",
+    "email": "zac@wohlstein.media"
+  }
+}
